@@ -314,7 +314,7 @@ h2 em {
   border-color: var(--green);
 }
 
-/* Live Streamlit application button */
+
 .button-live {
   color: #101810;
   background: var(--green);
@@ -1294,7 +1294,7 @@ h2 em {
   flex: 0 0 auto;
 }
 
-/* Tablet layout */
+
 @media (max-width: 980px) {
   .section-shell,
   .site-header {
@@ -1366,7 +1366,7 @@ h2 em {
   }
 }
 
-/* Mobile layout and overflow prevention */
+
 @media (max-width: 640px) {
   body {
     font-size: 14px;
@@ -1820,3 +1820,5 @@ h2 em {
     transition-duration: .01ms !important;
   }
 }
+
+main,section,.section-shell,.hero-visual,.pipeline,.chart-card,.dashboard-preview,.principles-card{min-width:0;max-width:100%}
