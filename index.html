@@ -9,6 +9,11 @@
   <meta property="og:title" content="Mutual Funds Analytics | Karan Veer Singh Sikarwar">
   <meta property="og:description" content="SQLite Star Schema, risk-adjusted fund scoring, and Streamlit app for Indian mutual funds.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karanveersingh05.github.io/MutualFundsAnalytics/">
+  <meta property="og:image" content="https://karanveersingh05.github.io/MutualFundsAnalytics/dashboard/Page_1_Industry_Overview.png">
+  <meta property="og:image:alt" content="Industry overview dashboard export from the project">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://karanveersingh05.github.io/MutualFundsAnalytics/">
   <title>Mutual Funds Analytics | Karan Veer Singh Sikarwar</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -16,6 +21,7 @@
   <script defer src="script.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#top">
@@ -24,7 +30,7 @@
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">
-        <span></span><span></span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
 
       <nav id="main-nav" class="main-nav" aria-label="Main navigation">
@@ -37,7 +43,7 @@
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="hero">
       <div class="shell">
         <p class="hero-kicker">Bluestock Fintech Capstone · June 2026</p>
@@ -81,7 +87,7 @@
         <p class="section-intro">
           Ten source CSVs (scheme metadata, NAV history, AUM, SIP flows, category flows, folio
           counts, performance snapshots, transactions, holdings, and benchmark indices) are cleaned
-          and loaded into a 7-table SQLite Star Schema centered on fund and date dimensions.
+          and loaded into a 7-table SQLite Star Schema centred on fund and date dimensions.
         </p>
 
         <div class="spec-grid">
@@ -108,7 +114,7 @@
         <h2 class="section-title">Analytical modules</h2>
         <p class="section-intro">
           Each module answers a distinct question about fund performance, downside risk, or
-          investor flow behavior.
+          investor flow behaviour.
         </p>
 
         <div class="module-list">
@@ -186,7 +192,7 @@
           <li>
             <strong>Clean &amp; load</strong>
             <code>scripts/data_cleaning.py</code>
-            <span>Standardizes dates and scheme names, then populates the 7 SQLite tables.</span>
+            <span>Standardises dates and scheme names, then populates the 7 SQLite tables.</span>
           </li>
           <li>
             <strong>Compute metrics</strong>
@@ -211,19 +217,21 @@
         </p>
 
         <div class="dashboard-tabs" role="tablist" aria-label="Dashboard preview selector">
-          <button class="dashboard-tab is-active" type="button" role="tab" aria-selected="true" data-view="industry">Industry Overview</button>
-          <button class="dashboard-tab" type="button" role="tab" aria-selected="false" data-view="performance">Fund Performance</button>
-          <button class="dashboard-tab" type="button" role="tab" aria-selected="false" data-view="investor">Investor Analytics</button>
-          <button class="dashboard-tab" type="button" role="tab" aria-selected="false" data-view="sip">SIP Market Trends</button>
+          <button class="dashboard-tab is-active" type="button" role="tab" aria-selected="true" id="tab-industry" aria-controls="dashboard-panel" data-view="industry">Industry Overview</button>
+          <button class="dashboard-tab" type="button" role="tab" aria-selected="false" id="tab-performance" aria-controls="dashboard-panel" tabindex="-1" data-view="performance">Fund Performance</button>
+          <button class="dashboard-tab" type="button" role="tab" aria-selected="false" id="tab-investor" aria-controls="dashboard-panel" tabindex="-1" data-view="investor">Investor Analytics</button>
+          <button class="dashboard-tab" type="button" role="tab" aria-selected="false" id="tab-sip" aria-controls="dashboard-panel" tabindex="-1" data-view="sip">SIP Market Trends</button>
         </div>
 
-        <div class="dashboard-preview">
+        <noscript><p class="section-intro">Dashboard previews need JavaScript. The Industry Overview export is shown below, and the other pages are in the dashboard folder on GitHub.</p></noscript>
+
+        <div class="dashboard-preview" id="dashboard-panel" role="tabpanel" aria-labelledby="tab-industry" tabindex="0">
           <div class="preview-header">
             <span id="preview-title">INDUSTRY OVERVIEW / DASHBOARD EXPORT</span>
             <a id="preview-link" href="https://github.com/karanveersingh05/MutualFundsAnalytics/blob/main/dashboard/Page_1_Industry_Overview.png" target="_blank" rel="noopener noreferrer">Open image on GitHub -&gt;</a>
           </div>
           <div class="preview-image-wrap">
-            <img id="dashboard-image" src="https://raw.githubusercontent.com/karanveersingh05/MutualFundsAnalytics/main/dashboard/Page_1_Industry_Overview.png" alt="Industry overview dashboard export from the project" loading="lazy">
+            <img id="dashboard-image" src="dashboard/Page_1_Industry_Overview.png" alt="Industry overview dashboard export from the project" loading="lazy" decoding="async">
             <div id="image-fallback" class="image-fallback" hidden>Preview unavailable. Open the original file on GitHub.</div>
           </div>
         </div>

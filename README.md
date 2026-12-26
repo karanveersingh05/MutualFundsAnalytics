@@ -1,13 +1,17 @@
 # Bluestock Mutual Fund Analytics Platform
 
 > **Capstone Project - Bluestock Fintech**
-> End-to-end data engineering and analytics platform for Indian Mutual Funds.
+> Data engineering and analytics for Indian mutual funds, built as a Bluestock Fintech capstone.
 
 ---
 
 ## Overview
 
-This project delivers a complete analytical pipeline covering:
+Live site: https://karanveersingh05.github.io/MutualFundsAnalytics/
+
+Streamlit app: https://mutualfundsanalytics-bykaranveersingh.streamlit.app/
+
+The pipeline covers:
 - Automated ETL from raw AMFI/NSE data sources
 - Star-schema SQLite database (`bluestock_mf.db`)
 - Exploratory Data Analysis with 12+ visualisations
@@ -49,7 +53,11 @@ MutualFundsAnalytics/
 │   ├── schema.sql      # Star schema DDL
 │   └── queries.sql     # 10 analytical SQL queries
 ├── dashboard/          # Power BI mockup files + PDF
-├── run_pipeline.py     # Master execution script
+├── index.html          # Project website (GitHub Pages)
+├── styles.css
+├── script.js
+├── streamlit_app.py    # Interactive Streamlit app
+├── run_pipeline.py     # Runs the pipeline stages
 ├── requirements.txt
 └── data_dictionary.md
 ```
@@ -127,7 +135,7 @@ python scripts/recommender.py --risk High     # Options: Low | Moderate | High
 ## Key Results
 
 - **SIP ATH**: Rs 31,002 Cr in December 2025
-- **Folio Growth**: 13.26 Cr (Jan 2022) → 26.12 Cr (Dec 2025)
+- **Folio Growth**: 13.26 Cr (Jan 2022) to 26.12 Cr (Dec 2025)
 - **AUM Leader**: SBI Mutual Fund at Rs 12.5 Lakh Crore
 - **Top Scorecard Fund**: ICICI Pru Midcap - Score: 100/100
 - **Best Sharpe**: Mirae Asset Large Cap (Sharpe: 1.07)
